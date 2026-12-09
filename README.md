@@ -67,4 +67,8 @@ The notebooks were written for Google Colab with a GPU and read their data from 
 Abdullah Alhamed, Information Systems, King Abdulaziz University.
 
 <!-- Add teammates and supervisor here. -->
-Supervisor: Mohammed Khoja - Teammates: Omar Almuallimi, Abdullah Alshehri, Awad Alharthi, Albraa Bahaddad.
+## Supervisor
+Mohammed Khoja 
+
+## Teammates
+Omar Almuallimi, Abdullah Alshehri, Awad Alharthi, Albraa Bahaddad.
